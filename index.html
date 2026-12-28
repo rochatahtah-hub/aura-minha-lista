@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Minha Lista: um gerenciador de tarefas simples." />
+    <title>Minha Lista</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header>
+        <h1>Minha Lista</h1>
+        <p id="counter" class="counter" aria-live="polite">Carregando…</p>
+      </header>
+
+      <form id="task-form" class="task-form" autocomplete="off">
+        <label for="task-input" class="sr-only">Nova tarefa</label>
+        <input id="task-input" type="text" maxlength="200" placeholder="O que precisa ser feito?" required />
+        <button type="submit" id="add-btn">Adicionar tarefa</button>
+      </form>
+
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty" class="empty" hidden>Nenhuma tarefa por aqui. Adicione a primeira!</p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
